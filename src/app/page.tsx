@@ -182,74 +182,76 @@ export default function Home() {
           </div>
         </section>
         {/* Testimonials - Proof of Performance */}
-        <section className="py-24 bg-bg-dark text-white overflow-hidden relative">
-          <div className="container mx-auto px-4 relative z-10 mb-16">
-            <div className="flex flex-col md:flex-row items-end justify-between gap-8 border-b border-white/10 pb-12">
-              <div className="max-w-2xl">
-                <span className="text-primary-red text-xs md:text-sm font-black uppercase tracking-[0.4em] mb-4 block">Proof of Performance</span>
-                <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tighter italic leading-none">
-                  TRUSTED BY THE <br />
-                  <span className="text-primary-red">BUSINESS LEADERS</span> OF MISSOULA
-                </h2>
-              </div>
-              <div className="hidden md:block text-right">
-                <p className="text-accent-neutral/60 font-bold uppercase tracking-widest text-xs">Averaging 500+ Reliable Units</p>
-                <div className="flex items-center gap-2 mt-2">
-                  {[...Array(5)].map((_, i) => (
-                    <svg key={i} className="w-4 h-4 text-primary-red fill-current" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                    </svg>
-                  ))}
+        {false && (
+          <section className="py-24 bg-bg-dark text-white overflow-hidden relative">
+            <div className="container mx-auto px-4 relative z-10 mb-16">
+              <div className="flex flex-col md:flex-row items-end justify-between gap-8 border-b border-white/10 pb-12">
+                <div className="max-w-2xl">
+                  <span className="text-primary-red text-xs md:text-sm font-black uppercase tracking-[0.4em] mb-4 block">Proof of Performance</span>
+                  <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tighter italic leading-none">
+                    TRUSTED BY THE <br />
+                    <span className="text-primary-red">BUSINESS LEADERS</span> OF MISSOULA
+                  </h2>
+                </div>
+                <div className="hidden md:block text-right">
+                  <p className="text-accent-neutral/60 font-bold uppercase tracking-widest text-xs">Averaging 500+ Reliable Units</p>
+                  <div className="flex items-center gap-2 mt-2">
+                    {[...Array(5)].map((_, i) => (
+                      <svg key={i} className="w-4 h-4 text-primary-red fill-current" viewBox="0 0 20 20">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                      </svg>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
 
-          {/* Testimonial Sliding Track */}
-          <div className="relative w-full flex overflow-hidden py-12">
-            <div className="flex whitespace-nowrap animate-marquee hover:[animation-play-state:paused]">
-              {[...Array(2)].map((_, groupIndex) => (
-                <div key={groupIndex} className="flex gap-8 px-4">
-                  {[
-                    {
-                      name: "Logistics Manager",
-                      company: "Missoula Express",
-                      text: "Accurate Auto is the backbone of our delivery fleet. Their priority scheduling and precision diagnostics keep our trucks on the road 24/7."
-                    },
-                    {
-                      name: "Operations Director",
-                      company: "Valley Fleet Services",
-                      text: "Professional, transparent, and built for business. They understand that downtime is lost revenue. Highly recommended for any commercial account."
-                    },
-                    {
-                      name: "Business Owner",
-                      company: "Mountain West Supply",
-                      text: "The only shop in Missoula we trust with our specialized diesel units. Their certified techs are clearly the best in the business."
-                    }
-                  ].map((cite, i) => (
-                    <div
-                      key={i}
-                      className="inline-block w-[400px] md:w-[500px] bg-white/5 backdrop-blur-xl border border-white/10 p-10 md:p-14 rounded-sm shadow-2xl relative overflow-hidden group"
-                    >
-                      <div className="absolute top-0 left-0 w-1 h-full bg-primary-red transform scale-y-0 group-hover:scale-y-100 transition-transform duration-500" />
-                      <div className="text-primary-red text-6xl font-black opacity-10 absolute top-4 right-8">"</div>
-                      <p className="whitespace-normal text-lg md:text-xl font-medium leading-relaxed italic text-accent-neutral/90 mb-10">
-                        {cite.text}
-                      </p>
-                      <div className="relative z-10">
-                        <span className="block font-black uppercase tracking-widest text-white text-sm">{cite.name}</span>
-                        <span className="block font-bold uppercase tracking-widest text-primary-red text-[10px] mt-1">{cite.company}</span>
+            {/* Testimonial Sliding Track */}
+            <div className="relative w-full flex overflow-hidden py-12">
+              <div className="flex whitespace-nowrap animate-marquee hover:[animation-play-state:paused]">
+                {[...Array(2)].map((_, groupIndex) => (
+                  <div key={groupIndex} className="flex gap-8 px-4">
+                    {[
+                      {
+                        name: "Logistics Manager",
+                        company: "Missoula Express",
+                        text: "Accurate Auto is the backbone of our delivery fleet. Their priority scheduling and precision diagnostics keep our trucks on the road 24/7."
+                      },
+                      {
+                        name: "Operations Director",
+                        company: "Valley Fleet Services",
+                        text: "Professional, transparent, and built for business. They understand that downtime is lost revenue. Highly recommended for any commercial account."
+                      },
+                      {
+                        name: "Business Owner",
+                        company: "Mountain West Supply",
+                        text: "The only shop in Missoula we trust with our specialized diesel units. Their certified techs are clearly the best in the business."
+                      }
+                    ].map((cite, i) => (
+                      <div
+                        key={i}
+                        className="inline-block w-[400px] md:w-[500px] bg-white/5 backdrop-blur-xl border border-white/10 p-10 md:p-14 rounded-sm shadow-2xl relative overflow-hidden group"
+                      >
+                        <div className="absolute top-0 left-0 w-1 h-full bg-primary-red transform scale-y-0 group-hover:scale-y-100 transition-transform duration-500" />
+                        <div className="text-primary-red text-6xl font-black opacity-10 absolute top-4 right-8">"</div>
+                        <p className="whitespace-normal text-lg md:text-xl font-medium leading-relaxed italic text-accent-neutral/90 mb-10">
+                          {cite.text}
+                        </p>
+                        <div className="relative z-10">
+                          <span className="block font-black uppercase tracking-widest text-white text-sm">{cite.name}</span>
+                          <span className="block font-bold uppercase tracking-widest text-primary-red text-[10px] mt-1">{cite.company}</span>
+                        </div>
                       </div>
-                    </div>
-                  ))}
-                </div>
-              ))}
+                    ))}
+                  </div>
+                ))}
+              </div>
             </div>
-          </div>
 
-          {/* Subtle light effect behind track */}
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-32 bg-primary-red/5 blur-[120px] pointer-events-none" />
-        </section>
+            {/* Subtle light effect behind track */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-32 bg-primary-red/5 blur-[120px] pointer-events-none" />
+          </section>
+        )}
       </main>
 
       <Footer />
