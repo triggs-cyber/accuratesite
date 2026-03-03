@@ -63,7 +63,7 @@ export default function ContactPage() {
                                                     type="email"
                                                     id="email"
                                                     name="email"
-                                                    placeholder="email@company.com"
+                                                    placeholder="services@accurateautorepairs.net"
                                                     className="w-full bg-white border border-accent-neutral/30 p-4 focus:border-primary-red focus:outline-none transition-colors font-medium text-bg-dark"
                                                     required
                                                 />

@@ -1,4 +1,5 @@
 import { businessDetails } from "@/config/business";
+import Link from "next/link";
 
 export function Footer() {
     return (
@@ -15,17 +16,17 @@ export function Footer() {
                             </span>
                         </div>
                         <p className="text-accent-neutral text-sm leading-relaxed">
-                            Professional automotive repair and maintenance services in Missoula, Montana. Reliable, honest, and accurate since 20XX.
+                            Professional automotive repair and maintenance services in Missoula, Montana. Reliable, honest, and accurate since 2022.
                         </p>
                     </div>
 
                     <div>
                         <h3 className="text-lg font-bold mb-6 text-white uppercase tracking-wider">Quick Links</h3>
                         <ul className="space-y-3 text-accent-neutral text-sm font-medium">
-                            <li><a href="#services" className="hover:text-primary-red transition-colors">Our Services</a></li>
-                            <li><a href="#about" className="hover:text-primary-red transition-colors">About Us</a></li>
-                            <li><a href="#appointment" className="hover:text-primary-red transition-colors">Book Appointment</a></li>
-                            <li><a href="#contact" className="hover:text-primary-red transition-colors">Contact</a></li>
+                            <li><Link href="/services" className="hover:text-primary-red transition-colors">Our Services</Link></li>
+                            <li><Link href="/about" className="hover:text-primary-red transition-colors">About Us</Link></li>
+                            <li><Link href="/fleet" className="hover:text-primary-red transition-colors">Fleet Solutions</Link></li>
+                            <li><Link href="/contact" className="hover:text-primary-red transition-colors">Contact</Link></li>
                         </ul>
                     </div>
 
@@ -62,6 +63,12 @@ export function Footer() {
                                     {businessDetails.phone}
                                 </a>
                             </li>
+                            <li className="flex items-center gap-3 mt-4">
+                                <span className="text-primary-red font-bold text-lg leading-none">✉️</span>
+                                <a href={`mailto:${businessDetails.email}`} className="text-sm font-bold text-white break-all hover:text-primary-red transition-colors">
+                                    {businessDetails.email}
+                                </a>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -72,6 +79,6 @@ export function Footer() {
                     </p>
                 </div>
             </div>
-        </footer>
+        </footer >
     );
 }
